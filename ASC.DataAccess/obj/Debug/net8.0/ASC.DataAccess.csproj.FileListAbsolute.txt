@@ -1,0 +1,17 @@
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\bin\Debug\net8.0\ASC.DataAccess.deps.json
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\bin\Debug\net8.0\ASC.DataAccess.dll
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\bin\Debug\net8.0\ASC.DataAccess.pdb
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\bin\Debug\net8.0\ASC.Model.dll
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\bin\Debug\net8.0\ASC.Utilities.dll
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\bin\Debug\net8.0\ASC.Model.pdb
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\bin\Debug\net8.0\ASC.Utilities.pdb
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.DataAccess.AssemblyInfo.cs
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.Data.47B3A96C.Up2Date
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.DataAccess.dll
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\refint\ASC.DataAccess.dll
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ASC.DataAccess.pdb
+C:\Users\Isanii\source\repos\ASC.Solution\ASC.DataAccess\obj\Debug\net8.0\ref\ASC.DataAccess.dll
